@@ -88,7 +88,7 @@ sample size, close to the 2.5% expected by chance under its rule.
 ## Reference
 
 The method, its positive controls, and its false-positive calibration are
-described in the accompanying paper, *A Matched-Null Test of Whether the
-Clusters a Pipeline Reports Are Real, With an Application to Personality
-Types* (Meng, 2026, under review). Its personality application was
+described in the accompanying paper, *A Matched-Null Test of Whether a
+Reported Cluster Count Exceeds Its Reference Model, With an Application to
+Personality Types* (Meng, 2026; preprint: <https://doi.org/10.31234/693td>). Its personality application was
 preregistered as *Types Without Taxa* (<https://osf.io/2ekcg>).
